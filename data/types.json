@@ -1,0 +1,306 @@
+{
+  "verified": "2026-08-16",
+  "element_count": 9,
+  "multipliers": {
+    "super_effective": 1.6,
+    "resisted": 0.625,
+    "neutral": 1.0,
+    "note": "1.6 and 0.625 are reciprocals; no immunities; same-type hits are resisted"
+  },
+  "types": [
+    {
+      "name": "Fire",
+      "aliases": [],
+      "zh": "火"
+    },
+    {
+      "name": "Water",
+      "aliases": [],
+      "zh": "水"
+    },
+    {
+      "name": "Grass",
+      "aliases": [],
+      "zh": "草"
+    },
+    {
+      "name": "Lightning",
+      "aliases": [
+        "Electric"
+      ],
+      "zh": "雷"
+    },
+    {
+      "name": "Ice",
+      "aliases": [],
+      "zh": "冰"
+    },
+    {
+      "name": "Earth",
+      "aliases": [
+        "Rock"
+      ],
+      "zh": "土"
+    },
+    {
+      "name": "Wind",
+      "aliases": [],
+      "zh": "风"
+    },
+    {
+      "name": "Light",
+      "aliases": [
+        "Holy"
+      ],
+      "zh": "光"
+    },
+    {
+      "name": "Dark",
+      "aliases": [],
+      "zh": "暗"
+    }
+  ],
+  "effectiveness": [
+    {
+      "attacker": "Fire",
+      "defender": "Grass",
+      "multiplier": 1.6
+    },
+    {
+      "attacker": "Fire",
+      "defender": "Ice",
+      "multiplier": 1.6
+    },
+    {
+      "attacker": "Fire",
+      "defender": "Fire",
+      "multiplier": 0.625
+    },
+    {
+      "attacker": "Fire",
+      "defender": "Water",
+      "multiplier": 0.625
+    },
+    {
+      "attacker": "Fire",
+      "defender": "Earth",
+      "multiplier": 0.625
+    },
+    {
+      "attacker": "Fire",
+      "defender": "Light",
+      "multiplier": 0.625
+    },
+    {
+      "attacker": "Water",
+      "defender": "Fire",
+      "multiplier": 1.6
+    },
+    {
+      "attacker": "Water",
+      "defender": "Earth",
+      "multiplier": 1.6
+    },
+    {
+      "attacker": "Water",
+      "defender": "Water",
+      "multiplier": 0.625
+    },
+    {
+      "attacker": "Water",
+      "defender": "Grass",
+      "multiplier": 0.625
+    },
+    {
+      "attacker": "Water",
+      "defender": "Ice",
+      "multiplier": 0.625
+    },
+    {
+      "attacker": "Water",
+      "defender": "Light",
+      "multiplier": 0.625
+    },
+    {
+      "attacker": "Grass",
+      "defender": "Water",
+      "multiplier": 1.6
+    },
+    {
+      "attacker": "Grass",
+      "defender": "Earth",
+      "multiplier": 1.6
+    },
+    {
+      "attacker": "Grass",
+      "defender": "Fire",
+      "multiplier": 0.625
+    },
+    {
+      "attacker": "Grass",
+      "defender": "Grass",
+      "multiplier": 0.625
+    },
+    {
+      "attacker": "Grass",
+      "defender": "Light",
+      "multiplier": 0.625
+    },
+    {
+      "attacker": "Lightning",
+      "defender": "Water",
+      "multiplier": 1.6
+    },
+    {
+      "attacker": "Lightning",
+      "defender": "Wind",
+      "multiplier": 1.6
+    },
+    {
+      "attacker": "Lightning",
+      "defender": "Lightning",
+      "multiplier": 0.625
+    },
+    {
+      "attacker": "Lightning",
+      "defender": "Ice",
+      "multiplier": 0.625
+    },
+    {
+      "attacker": "Lightning",
+      "defender": "Earth",
+      "multiplier": 0.625
+    },
+    {
+      "attacker": "Ice",
+      "defender": "Water",
+      "multiplier": 1.6
+    },
+    {
+      "attacker": "Ice",
+      "defender": "Lightning",
+      "multiplier": 1.6
+    },
+    {
+      "attacker": "Ice",
+      "defender": "Fire",
+      "multiplier": 0.625
+    },
+    {
+      "attacker": "Ice",
+      "defender": "Ice",
+      "multiplier": 0.625
+    },
+    {
+      "attacker": "Ice",
+      "defender": "Earth",
+      "multiplier": 0.625
+    },
+    {
+      "attacker": "Ice",
+      "defender": "Wind",
+      "multiplier": 0.625
+    },
+    {
+      "attacker": "Earth",
+      "defender": "Lightning",
+      "multiplier": 1.6
+    },
+    {
+      "attacker": "Earth",
+      "defender": "Ice",
+      "multiplier": 1.6
+    },
+    {
+      "attacker": "Earth",
+      "defender": "Water",
+      "multiplier": 0.625
+    },
+    {
+      "attacker": "Earth",
+      "defender": "Grass",
+      "multiplier": 0.625
+    },
+    {
+      "attacker": "Earth",
+      "defender": "Earth",
+      "multiplier": 0.625
+    },
+    {
+      "attacker": "Earth",
+      "defender": "Dark",
+      "multiplier": 0.625
+    },
+    {
+      "attacker": "Wind",
+      "defender": "Grass",
+      "multiplier": 1.6
+    },
+    {
+      "attacker": "Wind",
+      "defender": "Dark",
+      "multiplier": 1.6
+    },
+    {
+      "attacker": "Wind",
+      "defender": "Lightning",
+      "multiplier": 0.625
+    },
+    {
+      "attacker": "Wind",
+      "defender": "Wind",
+      "multiplier": 0.625
+    },
+    {
+      "attacker": "Light",
+      "defender": "Wind",
+      "multiplier": 1.6
+    },
+    {
+      "attacker": "Light",
+      "defender": "Dark",
+      "multiplier": 1.6
+    },
+    {
+      "attacker": "Light",
+      "defender": "Lightning",
+      "multiplier": 0.625
+    },
+    {
+      "attacker": "Light",
+      "defender": "Light",
+      "multiplier": 0.625
+    },
+    {
+      "attacker": "Dark",
+      "defender": "Fire",
+      "multiplier": 1.6
+    },
+    {
+      "attacker": "Dark",
+      "defender": "Grass",
+      "multiplier": 1.6
+    },
+    {
+      "attacker": "Dark",
+      "defender": "Light",
+      "multiplier": 1.6
+    },
+    {
+      "attacker": "Dark",
+      "defender": "Water",
+      "multiplier": 0.625
+    },
+    {
+      "attacker": "Dark",
+      "defender": "Wind",
+      "multiplier": 0.625
+    }
+  ],
+  "sources": [
+    "https://wiki.aniimo.com (element list, verified 2026-08-16)",
+    "https://aniimotools.dev/type-chart/ (matchup matrix, in-game Counters Info, updated 2026-08-10)",
+    "https://wiki.aniimo.com/tw (Traditional Chinese naming)"
+  ],
+  "caveat": "Beta data (in-game Counters Info); may change at the 2026-09-16 launch. Re-verify after release."
+}

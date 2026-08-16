@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1222" height="1252" viewBox="0 0 1222 1252" font-family="Arial, Helvetica, sans-serif">
+<rect width="1222" height="1252" fill="#0b1220"/>
+<text x="48" y="66" fill="#f8fafc" font-size="40" font-weight="bold">Aniimo Type Chart</text>
+<text x="48" y="100" fill="#94a3b8" font-size="22">All 9 elements — attacker rows vs defender columns</text>
+<text x="48" y="128" fill="#94a3b8" font-size="18">Light=Holy · Earth=Rock · Lightning=Electric (old names) · verified 2026-08-16 · data: aniimo.wiki</text>
+<circle cx="230" cy="110" r="9" fill="#f97316"/>
+<text x="246" y="118" fill="#f8fafc" font-size="22" font-weight="bold">Fire</text>
+<circle cx="338" cy="110" r="9" fill="#3b82f6"/>
+<text x="354" y="118" fill="#f8fafc" font-size="22" font-weight="bold">Water</text>
+<circle cx="446" cy="110" r="9" fill="#22c55e"/>
+<text x="462" y="118" fill="#f8fafc" font-size="22" font-weight="bold">Grass</text>
+<circle cx="554" cy="110" r="9" fill="#eab308"/>
+<text x="570" y="118" fill="#f8fafc" font-size="22" font-weight="bold">Lightning</text>
+<circle cx="662" cy="110" r="9" fill="#38bdf8"/>
+<text x="678" y="118" fill="#f8fafc" font-size="22" font-weight="bold">Ice</text>
+<circle cx="770" cy="110" r="9" fill="#b45309"/>
+<text x="786" y="118" fill="#f8fafc" font-size="22" font-weight="bold">Earth</text>
+<circle cx="878" cy="110" r="9" fill="#2dd4bf"/>
+<text x="894" y="118" fill="#f8fafc" font-size="22" font-weight="bold">Wind</text>
+<circle cx="986" cy="110" r="9" fill="#cbd5e1"/>
+<text x="1002" y="118" fill="#f8fafc" font-size="22" font-weight="bold">Light</text>
+<circle cx="1094" cy="110" r="9" fill="#71717a"/>
+<text x="1110" y="118" fill="#f8fafc" font-size="22" font-weight="bold">Dark</text>
+<circle cx="66" cy="204" r="9" fill="#f97316"/>
+<text x="84" y="212" fill="#f8fafc" font-size="24" font-weight="bold">Fire</text>
+<text x="84" y="234" fill="#94a3b8" font-size="15">attacks →</text>
+<rect x="214" y="154" width="100" height="100" rx="10" fill="#7f1d1d"/>
+<text x="264" y="213" text-anchor="middle" fill="#fca5a5" font-size="22">0.625×</text>
+<rect x="322" y="154" width="100" height="100" rx="10" fill="#7f1d1d"/>
+<text x="372" y="213" text-anchor="middle" fill="#fca5a5" font-size="22">0.625×</text>
+<rect x="430" y="154" width="100" height="100" rx="10" fill="#14532d"/>
+<text x="480" y="213" text-anchor="middle" fill="#4ade80" font-size="26" font-weight="bold">1.6×</text>
+<rect x="538" y="154" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<rect x="646" y="154" width="100" height="100" rx="10" fill="#14532d"/>
+<text x="696" y="213" text-anchor="middle" fill="#4ade80" font-size="26" font-weight="bold">1.6×</text>
+<rect x="754" y="154" width="100" height="100" rx="10" fill="#7f1d1d"/>
+<text x="804" y="213" text-anchor="middle" fill="#fca5a5" font-size="22">0.625×</text>
+<rect x="862" y="154" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<rect x="970" y="154" width="100" height="100" rx="10" fill="#7f1d1d"/>
+<text x="1020" y="213" text-anchor="middle" fill="#fca5a5" font-size="22">0.625×</text>
+<rect x="1078" y="154" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<circle cx="66" cy="312" r="9" fill="#3b82f6"/>
+<text x="84" y="320" fill="#f8fafc" font-size="24" font-weight="bold">Water</text>
+<text x="84" y="342" fill="#94a3b8" font-size="15">attacks →</text>
+<rect x="214" y="262" width="100" height="100" rx="10" fill="#14532d"/>
+<text x="264" y="321" text-anchor="middle" fill="#4ade80" font-size="26" font-weight="bold">1.6×</text>
+<rect x="322" y="262" width="100" height="100" rx="10" fill="#7f1d1d"/>
+<text x="372" y="321" text-anchor="middle" fill="#fca5a5" font-size="22">0.625×</text>
+<rect x="430" y="262" width="100" height="100" rx="10" fill="#7f1d1d"/>
+<text x="480" y="321" text-anchor="middle" fill="#fca5a5" font-size="22">0.625×</text>
+<rect x="538" y="262" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<rect x="646" y="262" width="100" height="100" rx="10" fill="#7f1d1d"/>
+<text x="696" y="321" text-anchor="middle" fill="#fca5a5" font-size="22">0.625×</text>
+<rect x="754" y="262" width="100" height="100" rx="10" fill="#14532d"/>
+<text x="804" y="321" text-anchor="middle" fill="#4ade80" font-size="26" font-weight="bold">1.6×</text>
+<rect x="862" y="262" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<rect x="970" y="262" width="100" height="100" rx="10" fill="#7f1d1d"/>
+<text x="1020" y="321" text-anchor="middle" fill="#fca5a5" font-size="22">0.625×</text>
+<rect x="1078" y="262" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<circle cx="66" cy="420" r="9" fill="#22c55e"/>
+<text x="84" y="428" fill="#f8fafc" font-size="24" font-weight="bold">Grass</text>
+<text x="84" y="450" fill="#94a3b8" font-size="15">attacks →</text>
+<rect x="214" y="370" width="100" height="100" rx="10" fill="#7f1d1d"/>
+<text x="264" y="429" text-anchor="middle" fill="#fca5a5" font-size="22">0.625×</text>
+<rect x="322" y="370" width="100" height="100" rx="10" fill="#14532d"/>
+<text x="372" y="429" text-anchor="middle" fill="#4ade80" font-size="26" font-weight="bold">1.6×</text>
+<rect x="430" y="370" width="100" height="100" rx="10" fill="#7f1d1d"/>
+<text x="480" y="429" text-anchor="middle" fill="#fca5a5" font-size="22">0.625×</text>
+<rect x="538" y="370" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<rect x="646" y="370" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<rect x="754" y="370" width="100" height="100" rx="10" fill="#14532d"/>
+<text x="804" y="429" text-anchor="middle" fill="#4ade80" font-size="26" font-weight="bold">1.6×</text>
+<rect x="862" y="370" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<rect x="970" y="370" width="100" height="100" rx="10" fill="#7f1d1d"/>
+<text x="1020" y="429" text-anchor="middle" fill="#fca5a5" font-size="22">0.625×</text>
+<rect x="1078" y="370" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<circle cx="66" cy="528" r="9" fill="#eab308"/>
+<text x="84" y="536" fill="#f8fafc" font-size="24" font-weight="bold">Lightning</text>
+<text x="84" y="558" fill="#94a3b8" font-size="15">attacks →</text>
+<rect x="214" y="478" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<rect x="322" y="478" width="100" height="100" rx="10" fill="#14532d"/>
+<text x="372" y="537" text-anchor="middle" fill="#4ade80" font-size="26" font-weight="bold">1.6×</text>
+<rect x="430" y="478" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<rect x="538" y="478" width="100" height="100" rx="10" fill="#7f1d1d"/>
+<text x="588" y="537" text-anchor="middle" fill="#fca5a5" font-size="22">0.625×</text>
+<rect x="646" y="478" width="100" height="100" rx="10" fill="#7f1d1d"/>
+<text x="696" y="537" text-anchor="middle" fill="#fca5a5" font-size="22">0.625×</text>
+<rect x="754" y="478" width="100" height="100" rx="10" fill="#7f1d1d"/>
+<text x="804" y="537" text-anchor="middle" fill="#fca5a5" font-size="22">0.625×</text>
+<rect x="862" y="478" width="100" height="100" rx="10" fill="#14532d"/>
+<text x="912" y="537" text-anchor="middle" fill="#4ade80" font-size="26" font-weight="bold">1.6×</text>
+<rect x="970" y="478" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<rect x="1078" y="478" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<circle cx="66" cy="636" r="9" fill="#38bdf8"/>
+<text x="84" y="644" fill="#f8fafc" font-size="24" font-weight="bold">Ice</text>
+<text x="84" y="666" fill="#94a3b8" font-size="15">attacks →</text>
+<rect x="214" y="586" width="100" height="100" rx="10" fill="#7f1d1d"/>
+<text x="264" y="645" text-anchor="middle" fill="#fca5a5" font-size="22">0.625×</text>
+<rect x="322" y="586" width="100" height="100" rx="10" fill="#14532d"/>
+<text x="372" y="645" text-anchor="middle" fill="#4ade80" font-size="26" font-weight="bold">1.6×</text>
+<rect x="430" y="586" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<rect x="538" y="586" width="100" height="100" rx="10" fill="#14532d"/>
+<text x="588" y="645" text-anchor="middle" fill="#4ade80" font-size="26" font-weight="bold">1.6×</text>
+<rect x="646" y="586" width="100" height="100" rx="10" fill="#7f1d1d"/>
+<text x="696" y="645" text-anchor="middle" fill="#fca5a5" font-size="22">0.625×</text>
+<rect x="754" y="586" width="100" height="100" rx="10" fill="#7f1d1d"/>
+<text x="804" y="645" text-anchor="middle" fill="#fca5a5" font-size="22">0.625×</text>
+<rect x="862" y="586" width="100" height="100" rx="10" fill="#7f1d1d"/>
+<text x="912" y="645" text-anchor="middle" fill="#fca5a5" font-size="22">0.625×</text>
+<rect x="970" y="586" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<rect x="1078" y="586" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<circle cx="66" cy="744" r="9" fill="#b45309"/>
+<text x="84" y="752" fill="#f8fafc" font-size="24" font-weight="bold">Earth</text>
+<text x="84" y="774" fill="#94a3b8" font-size="15">attacks →</text>
+<rect x="214" y="694" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<rect x="322" y="694" width="100" height="100" rx="10" fill="#7f1d1d"/>
+<text x="372" y="753" text-anchor="middle" fill="#fca5a5" font-size="22">0.625×</text>
+<rect x="430" y="694" width="100" height="100" rx="10" fill="#7f1d1d"/>
+<text x="480" y="753" text-anchor="middle" fill="#fca5a5" font-size="22">0.625×</text>
+<rect x="538" y="694" width="100" height="100" rx="10" fill="#14532d"/>
+<text x="588" y="753" text-anchor="middle" fill="#4ade80" font-size="26" font-weight="bold">1.6×</text>
+<rect x="646" y="694" width="100" height="100" rx="10" fill="#14532d"/>
+<text x="696" y="753" text-anchor="middle" fill="#4ade80" font-size="26" font-weight="bold">1.6×</text>
+<rect x="754" y="694" width="100" height="100" rx="10" fill="#7f1d1d"/>
+<text x="804" y="753" text-anchor="middle" fill="#fca5a5" font-size="22">0.625×</text>
+<rect x="862" y="694" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<rect x="970" y="694" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<rect x="1078" y="694" width="100" height="100" rx="10" fill="#7f1d1d"/>
+<text x="1128" y="753" text-anchor="middle" fill="#fca5a5" font-size="22">0.625×</text>
+<circle cx="66" cy="852" r="9" fill="#2dd4bf"/>
+<text x="84" y="860" fill="#f8fafc" font-size="24" font-weight="bold">Wind</text>
+<text x="84" y="882" fill="#94a3b8" font-size="15">attacks →</text>
+<rect x="214" y="802" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<rect x="322" y="802" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<rect x="430" y="802" width="100" height="100" rx="10" fill="#14532d"/>
+<text x="480" y="861" text-anchor="middle" fill="#4ade80" font-size="26" font-weight="bold">1.6×</text>
+<rect x="538" y="802" width="100" height="100" rx="10" fill="#7f1d1d"/>
+<text x="588" y="861" text-anchor="middle" fill="#fca5a5" font-size="22">0.625×</text>
+<rect x="646" y="802" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<rect x="754" y="802" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<rect x="862" y="802" width="100" height="100" rx="10" fill="#7f1d1d"/>
+<text x="912" y="861" text-anchor="middle" fill="#fca5a5" font-size="22">0.625×</text>
+<rect x="970" y="802" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<rect x="1078" y="802" width="100" height="100" rx="10" fill="#14532d"/>
+<text x="1128" y="861" text-anchor="middle" fill="#4ade80" font-size="26" font-weight="bold">1.6×</text>
+<circle cx="66" cy="960" r="9" fill="#cbd5e1"/>
+<text x="84" y="968" fill="#f8fafc" font-size="24" font-weight="bold">Light</text>
+<text x="84" y="990" fill="#94a3b8" font-size="15">attacks →</text>
+<rect x="214" y="910" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<rect x="322" y="910" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<rect x="430" y="910" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<rect x="538" y="910" width="100" height="100" rx="10" fill="#7f1d1d"/>
+<text x="588" y="969" text-anchor="middle" fill="#fca5a5" font-size="22">0.625×</text>
+<rect x="646" y="910" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<rect x="754" y="910" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<rect x="862" y="910" width="100" height="100" rx="10" fill="#14532d"/>
+<text x="912" y="969" text-anchor="middle" fill="#4ade80" font-size="26" font-weight="bold">1.6×</text>
+<rect x="970" y="910" width="100" height="100" rx="10" fill="#7f1d1d"/>
+<text x="1020" y="969" text-anchor="middle" fill="#fca5a5" font-size="22">0.625×</text>
+<rect x="1078" y="910" width="100" height="100" rx="10" fill="#14532d"/>
+<text x="1128" y="969" text-anchor="middle" fill="#4ade80" font-size="26" font-weight="bold">1.6×</text>
+<circle cx="66" cy="1068" r="9" fill="#71717a"/>
+<text x="84" y="1076" fill="#f8fafc" font-size="24" font-weight="bold">Dark</text>
+<text x="84" y="1098" fill="#94a3b8" font-size="15">attacks →</text>
+<rect x="214" y="1018" width="100" height="100" rx="10" fill="#14532d"/>
+<text x="264" y="1077" text-anchor="middle" fill="#4ade80" font-size="26" font-weight="bold">1.6×</text>
+<rect x="322" y="1018" width="100" height="100" rx="10" fill="#7f1d1d"/>
+<text x="372" y="1077" text-anchor="middle" fill="#fca5a5" font-size="22">0.625×</text>
+<rect x="430" y="1018" width="100" height="100" rx="10" fill="#14532d"/>
+<text x="480" y="1077" text-anchor="middle" fill="#4ade80" font-size="26" font-weight="bold">1.6×</text>
+<rect x="538" y="1018" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<rect x="646" y="1018" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<rect x="754" y="1018" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<rect x="862" y="1018" width="100" height="100" rx="10" fill="#7f1d1d"/>
+<text x="912" y="1077" text-anchor="middle" fill="#fca5a5" font-size="22">0.625×</text>
+<rect x="970" y="1018" width="100" height="100" rx="10" fill="#14532d"/>
+<text x="1020" y="1077" text-anchor="middle" fill="#4ade80" font-size="26" font-weight="bold">1.6×</text>
+<rect x="1078" y="1018" width="100" height="100" rx="10" fill="#111a2c" stroke="#1e293b"/>
+<rect x="48" y="1150" width="16" height="16" rx="4" fill="#14532d"/>
+<text x="74" y="1163" fill="#f8fafc" font-size="20">1.6× super effective</text>
+<rect x="300" y="1150" width="16" height="16" rx="4" fill="#7f1d1d"/>
+<text x="326" y="1163" fill="#f8fafc" font-size="20">0.625× resisted</text>
+<rect x="520" y="1150" width="16" height="16" rx="4" fill="#111a2c" stroke="#1e293b"/>
+<text x="546" y="1163" fill="#f8fafc" font-size="20">1× neutral (no immunities)</text>
+<text x="48" y="1202" fill="#94a3b8" font-size="17">Beta data (in-game Counters Info) — may change at the 2026-09-16 launch. Free to embed with attribution to aniimo.wiki.</text>
+</svg>

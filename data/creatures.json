@@ -1,0 +1,2772 @@
+{
+ "verified": "2026-08-18",
+ "source": "Official Aniimo Index (wiki.aniimo.com), parsed from public SSR pages",
+ "license_note": "Compiled data MIT; game data © NetEase / Pawprint Studio — fan-maintained reference",
+ "count": 94,
+ "note": "No.013 is not yet revealed; entries 9997/9998 are unnumbered teaser reveals (Fennelun, Helion). Stats are launch-preview base values and may change before the September 16, 2026 release.",
+ "creatures": [
+  {
+   "no": "001",
+   "name": "Emberpup",
+   "elements": [
+    "Fire"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Nimbus Fields",
+    "Mistwoods",
+    "The Argent Strait",
+    "Echoback Landing",
+    "Beast Fang Ridge"
+   ],
+   "stats": {
+    "total": 371,
+    "hp": 67,
+    "atk": 86,
+    "pdef": 60,
+    "mdef": 53,
+    "break": 38,
+    "regen": 67
+   },
+   "trait": "Scorching Flames",
+   "evolution_family": [
+    "Emberpup",
+    "Flameruff"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-emberpup/"
+  },
+  {
+   "no": "002",
+   "name": "Flameruff",
+   "elements": [
+    "Fire"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": "Gamma",
+   "habitats": [
+    "Nimbus Fields",
+    "The Argent Strait",
+    "Echoback Landing",
+    "Beast Fang Ridge"
+   ],
+   "stats": {
+    "total": 445,
+    "hp": 81,
+    "atk": 104,
+    "pdef": 72,
+    "mdef": 63,
+    "break": 45,
+    "regen": 80
+   },
+   "trait": "Scorching Flames",
+   "evolution_family": [
+    "Emberpup",
+    "Flameruff"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-flameruff/"
+  },
+  {
+   "no": "003",
+   "name": "Scorchhowl",
+   "elements": [
+    "Fire"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "Beast Fang Ridge"
+   ],
+   "stats": {
+    "total": 495,
+    "hp": 90,
+    "atk": 115,
+    "pdef": 80,
+    "mdef": 70,
+    "break": 50,
+    "regen": 90
+   },
+   "trait": "Scorching Flames",
+   "evolution_family": [
+    "Emberpup",
+    "Flameruff"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-scorchhowl/"
+  },
+  {
+   "no": "004",
+   "name": "Inferlupa",
+   "elements": [
+    "Fire",
+    "Dark"
+   ],
+   "roles": [
+    "Breaker"
+   ],
+   "stage": "Nova",
+   "habitats": [],
+   "stats": {
+    "total": 551,
+    "hp": 95,
+    "atk": 89,
+    "pdef": 70,
+    "mdef": 80,
+    "break": 113,
+    "regen": 104
+   },
+   "trait": "Full Energy",
+   "evolution_family": [
+    "Emberpup",
+    "Flameruff"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-inferlupa/"
+  },
+  {
+   "no": "005",
+   "name": "Celestis",
+   "elements": [
+    "Dark"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Nimbus Fields",
+    "The Argent Strait",
+    "Echoback Landing",
+    "Forest of Falling Stars"
+   ],
+   "stats": {
+    "total": 412,
+    "hp": 77,
+    "atk": 106,
+    "pdef": 54,
+    "mdef": 57,
+    "break": 42,
+    "regen": 76
+   },
+   "trait": "Grand Sorcerer",
+   "evolution_family": [
+    "Celestis",
+    "Stellarys"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-celestis/"
+  },
+  {
+   "no": "006",
+   "name": "Stellarys",
+   "elements": [
+    "Dark"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "Forest of Falling Stars"
+   ],
+   "stats": {
+    "total": 485,
+    "hp": 90,
+    "atk": 125,
+    "pdef": 63,
+    "mdef": 67,
+    "break": 50,
+    "regen": 90
+   },
+   "trait": "Grand Sorcerer",
+   "evolution_family": [
+    "Celestis",
+    "Stellarys"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-stellarys/"
+  },
+  {
+   "no": "007",
+   "name": "Chirpi",
+   "elements": [
+    "Wind"
+   ],
+   "roles": [
+    "Support"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Nimbus Fields",
+    "The Argent Strait",
+    "Beast Fang Ridge",
+    "Blitzwood"
+   ],
+   "stats": {
+    "total": 443,
+    "hp": 96,
+    "atk": 75,
+    "pdef": 67,
+    "mdef": 69,
+    "break": 43,
+    "regen": 93
+   },
+   "trait": "Band Member",
+   "evolution_family": [
+    "Chirpi",
+    "Tromber",
+    "Cornet",
+    "Tubster"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-chirpi/"
+  },
+  {
+   "no": "008",
+   "name": "Tromber",
+   "elements": [
+    "Wind"
+   ],
+   "roles": [
+    "Support"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "The Argent Strait"
+   ],
+   "stats": {
+    "total": 522,
+    "hp": 113,
+    "atk": 88,
+    "pdef": 79,
+    "mdef": 81,
+    "break": 51,
+    "regen": 110
+   },
+   "trait": "Band Member",
+   "evolution_family": [
+    "Chirpi",
+    "Tromber",
+    "Cornet",
+    "Tubster"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-tromber/"
+  },
+  {
+   "no": "009",
+   "name": "Cornet",
+   "elements": [
+    "Wind"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "The Argent Strait"
+   ],
+   "stats": {
+    "total": 489,
+    "hp": 93,
+    "atk": 121,
+    "pdef": 66,
+    "mdef": 65,
+    "break": 50,
+    "regen": 94
+   },
+   "trait": "Air Superiority",
+   "evolution_family": [
+    "Chirpi",
+    "Tromber",
+    "Cornet",
+    "Tubster"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-cornet/"
+  },
+  {
+   "no": "010",
+   "name": "Tubster",
+   "elements": [
+    "Wind"
+   ],
+   "roles": [
+    "Breaker"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "The Argent Strait"
+   ],
+   "stats": {
+    "total": 535,
+    "hp": 108,
+    "atk": 75,
+    "pdef": 61,
+    "mdef": 110,
+    "break": 101,
+    "regen": 80
+   },
+   "trait": "Victory Concerto",
+   "evolution_family": [
+    "Chirpi",
+    "Tromber",
+    "Cornet",
+    "Tubster"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-tubster/"
+  },
+  {
+   "no": "011",
+   "name": "Iris",
+   "elements": [
+    "Grass"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Sea of Flowers"
+   ],
+   "stats": {
+    "total": 397,
+    "hp": 69,
+    "atk": 101,
+    "pdef": 53,
+    "mdef": 53,
+    "break": 50,
+    "regen": 71
+   },
+   "trait": "Disco Aniimo",
+   "evolution_family": [
+    "Iris",
+    "Irisal"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-iris/"
+  },
+  {
+   "no": "012",
+   "name": "Irisal",
+   "elements": [
+    "Grass"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "Sea of Flowers"
+   ],
+   "stats": {
+    "total": 504,
+    "hp": 100,
+    "atk": 116,
+    "pdef": 70,
+    "mdef": 70,
+    "break": 50,
+    "regen": 98
+   },
+   "trait": "Disco Aniimo",
+   "evolution_family": [
+    "Iris",
+    "Irisal"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-irisal/"
+  },
+  {
+   "no": "014",
+   "name": "Skippy",
+   "elements": [
+    "Water"
+   ],
+   "roles": [
+    "Healer"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Nimbus Fields",
+    "Mistwoods",
+    "Forest of Falling Stars"
+   ],
+   "stats": {
+    "total": 332,
+    "hp": 69,
+    "atk": 54,
+    "pdef": 45,
+    "mdef": 66,
+    "break": 50,
+    "regen": 48
+   },
+   "trait": "Water Spirit",
+   "evolution_family": [
+    "Skippy",
+    "Pranky"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-skippy/"
+  },
+  {
+   "no": "015",
+   "name": "Pranky",
+   "elements": [
+    "Water"
+   ],
+   "roles": [
+    "Healer"
+   ],
+   "stage": "Gamma",
+   "habitats": [
+    "Nimbus Fields",
+    "Mistwoods",
+    "Forest of Falling Stars"
+   ],
+   "stats": {
+    "total": 468,
+    "hp": 106,
+    "atk": 81,
+    "pdef": 65,
+    "mdef": 99,
+    "break": 45,
+    "regen": 72
+   },
+   "trait": "Water Spirit",
+   "evolution_family": [
+    "Skippy",
+    "Pranky"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-pranky/"
+  },
+  {
+   "no": "016",
+   "name": "Glacy",
+   "elements": [
+    "Water",
+    "Ice"
+   ],
+   "roles": [
+    "Healer"
+   ],
+   "stage": "Nova",
+   "habitats": [],
+   "stats": {
+    "total": 520,
+    "hp": 118,
+    "atk": 90,
+    "pdef": 72,
+    "mdef": 110,
+    "break": 50,
+    "regen": 80
+   },
+   "trait": "Water Spirit",
+   "evolution_family": [
+    "Skippy",
+    "Pranky"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-glacy/"
+  },
+  {
+   "no": "017",
+   "name": "Leafy",
+   "elements": [
+    "Grass",
+    "Water"
+   ],
+   "roles": [
+    "Regen"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "Mistwoods"
+   ],
+   "stats": {
+    "total": 530,
+    "hp": 120,
+    "atk": 90,
+    "pdef": 82,
+    "mdef": 82,
+    "break": 50,
+    "regen": 106
+   },
+   "trait": "Power of Nature",
+   "evolution_family": [
+    "Skippy",
+    "Pranky"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-leafy/"
+  },
+  {
+   "no": "018",
+   "name": "Nimbi",
+   "elements": [
+    "Wind"
+   ],
+   "roles": [
+    "Support"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Nimbus Fields",
+    "The Argent Strait"
+   ],
+   "stats": {
+    "total": 442,
+    "hp": 80,
+    "atk": 76,
+    "pdef": 68,
+    "mdef": 82,
+    "break": 43,
+    "regen": 93
+   },
+   "trait": "Shrouded in Mist",
+   "evolution_family": [
+    "Nimbi",
+    "Dreaple",
+    "Turbo"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-nimbi/"
+  },
+  {
+   "no": "019",
+   "name": "Turbo",
+   "elements": [
+    "Wind"
+   ],
+   "roles": [
+    "Support"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "Nimbus Fields"
+   ],
+   "stats": {
+    "total": 520,
+    "hp": 95,
+    "atk": 90,
+    "pdef": 80,
+    "mdef": 96,
+    "break": 50,
+    "regen": 109
+   },
+   "trait": "Shrouded in Mist",
+   "evolution_family": [
+    "Nimbi",
+    "Dreaple",
+    "Turbo"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-turbo/"
+  },
+  {
+   "no": "020",
+   "name": "Dreaple",
+   "elements": [
+    "Dark"
+   ],
+   "roles": [
+    "Support"
+   ],
+   "stage": "Nova",
+   "habitats": [],
+   "stats": {
+    "total": 530,
+    "hp": 120,
+    "atk": 90,
+    "pdef": 77,
+    "mdef": 108,
+    "break": 55,
+    "regen": 80
+   },
+   "trait": "Counting Sheep",
+   "evolution_family": [
+    "Nimbi",
+    "Dreaple",
+    "Turbo"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-dreaple/"
+  },
+  {
+   "no": "021",
+   "name": "Hummin",
+   "elements": [
+    "Grass"
+   ],
+   "roles": [
+    "Breaker"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Nimbus Fields",
+    "Mistwoods",
+    "The Argent Strait",
+    "Forest of Falling Stars",
+    "Blitzwood"
+   ],
+   "stats": {
+    "total": 458,
+    "hp": 94,
+    "atk": 60,
+    "pdef": 70,
+    "mdef": 94,
+    "break": 80,
+    "regen": 60
+   },
+   "trait": "Energized",
+   "evolution_family": [
+    "Hummin",
+    "Witchin",
+    "Tuckin"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-hummin/"
+  },
+  {
+   "no": "022",
+   "name": "Witchin",
+   "elements": [
+    "Dark",
+    "Grass"
+   ],
+   "roles": [
+    "Regen"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "Mistwoods"
+   ],
+   "stats": {
+    "total": 530,
+    "hp": 115,
+    "atk": 80,
+    "pdef": 80,
+    "mdef": 90,
+    "break": 50,
+    "regen": 115
+   },
+   "trait": "Prank",
+   "evolution_family": [
+    "Hummin",
+    "Witchin",
+    "Tuckin"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-witchin/"
+  },
+  {
+   "no": "023",
+   "name": "Tuckin",
+   "elements": [
+    "Grass"
+   ],
+   "roles": [
+    "Breaker"
+   ],
+   "stage": "Nova",
+   "habitats": [],
+   "stats": {
+    "total": 550,
+    "hp": 106,
+    "atk": 80,
+    "pdef": 83,
+    "mdef": 110,
+    "break": 100,
+    "regen": 71
+   },
+   "trait": "Prank Master",
+   "evolution_family": [
+    "Hummin",
+    "Witchin",
+    "Tuckin"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-tuckin/"
+  },
+  {
+   "no": "024",
+   "name": "Budclaw",
+   "elements": [
+    "Earth",
+    "Grass"
+   ],
+   "roles": [
+    "Breaker"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Zephyrus Landbridge",
+    "Nimbus Fields",
+    "Berylline Causeway",
+    "Beast Fang Ridge"
+   ],
+   "stats": {
+    "total": 454,
+    "hp": 76,
+    "atk": 64,
+    "pdef": 93,
+    "mdef": 65,
+    "break": 84,
+    "regen": 72
+   },
+   "trait": "Stealth",
+   "evolution_family": [
+    "Budclaw",
+    "Geoclaw",
+    "Shrubclaw"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-budclaw/"
+  },
+  {
+   "no": "025",
+   "name": "Shrubclaw",
+   "elements": [
+    "Earth",
+    "Grass"
+   ],
+   "roles": [
+    "Breaker"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "Berylline Causeway"
+   ],
+   "stats": {
+    "total": 535,
+    "hp": 90,
+    "atk": 75,
+    "pdef": 109,
+    "mdef": 77,
+    "break": 99,
+    "regen": 85
+   },
+   "trait": "Stealth",
+   "evolution_family": [
+    "Budclaw",
+    "Geoclaw",
+    "Shrubclaw"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-shrubclaw/"
+  },
+  {
+   "no": "026",
+   "name": "Geoclaw",
+   "elements": [
+    "Ice"
+   ],
+   "roles": [
+    "Breaker"
+   ],
+   "stage": "Nova",
+   "habitats": [],
+   "stats": {
+    "total": 550,
+    "hp": 93,
+    "atk": 80,
+    "pdef": 113,
+    "mdef": 79,
+    "break": 103,
+    "regen": 82
+   },
+   "trait": "Frostbite Sunder",
+   "evolution_family": [
+    "Budclaw",
+    "Geoclaw",
+    "Shrubclaw"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-geoclaw/"
+  },
+  {
+   "no": "027",
+   "name": "Sparki",
+   "elements": [
+    "Fire"
+   ],
+   "roles": [
+    "Regen"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Nimbus Fields",
+    "Beast Fang Ridge",
+    "Blitzwood"
+   ],
+   "stats": {
+    "total": 426,
+    "hp": 68,
+    "atk": 92,
+    "pdef": 60,
+    "mdef": 67,
+    "break": 41,
+    "regen": 98
+   },
+   "trait": "Blazing Flames",
+   "evolution_family": [
+    "Sparki",
+    "Flamerion"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-sparki/"
+  },
+  {
+   "no": "028",
+   "name": "Flamerion",
+   "elements": [
+    "Fire"
+   ],
+   "roles": [
+    "Regen"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "Beast Fang Ridge"
+   ],
+   "stats": {
+    "total": 502,
+    "hp": 80,
+    "atk": 108,
+    "pdef": 70,
+    "mdef": 79,
+    "break": 50,
+    "regen": 115
+   },
+   "trait": "Blazing Flames",
+   "evolution_family": [
+    "Sparki",
+    "Flamerion"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-flamerion/"
+  },
+  {
+   "no": "029",
+   "name": "Flutternym",
+   "elements": [
+    "Wind"
+   ],
+   "roles": [
+    "Healer"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Sea of Flowers",
+    "Nimbus Fields",
+    "Mistwoods",
+    "Blitzwood"
+   ],
+   "stats": {
+    "total": 437,
+    "hp": 94,
+    "atk": 81,
+    "pdef": 68,
+    "mdef": 68,
+    "break": 41,
+    "regen": 85
+   },
+   "trait": "Flutter Heal",
+   "evolution_family": [
+    "Flutternym",
+    "Gracewing"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-flutternym/"
+  },
+  {
+   "no": "030",
+   "name": "Gracewing",
+   "elements": [
+    "Wind"
+   ],
+   "roles": [
+    "Healer"
+   ],
+   "stage": "Nova",
+   "habitats": [],
+   "stats": {
+    "total": 515,
+    "hp": 110,
+    "atk": 95,
+    "pdef": 80,
+    "mdef": 80,
+    "break": 50,
+    "regen": 100
+   },
+   "trait": "Flutter Heal",
+   "evolution_family": [
+    "Flutternym",
+    "Gracewing"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-gracewing/"
+  },
+  {
+   "no": "031",
+   "name": "Somniwing",
+   "elements": [
+    "Wind",
+    "Grass"
+   ],
+   "roles": [
+    "Regen"
+   ],
+   "stage": null,
+   "habitats": [],
+   "stats": {
+    "total": 528,
+    "hp": 111,
+    "atk": 92,
+    "pdef": 80,
+    "mdef": 80,
+    "break": 50,
+    "regen": 115
+   },
+   "trait": "Energy Full",
+   "evolution_family": [
+    "Somniwing"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-somniwing/"
+  },
+  {
+   "no": "032",
+   "name": "Eko",
+   "elements": [
+    "Wind"
+   ],
+   "roles": [
+    "Support"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Forest of Falling Stars"
+   ],
+   "stats": {
+    "total": 440,
+    "hp": 70,
+    "atk": 112,
+    "pdef": 70,
+    "mdef": 57,
+    "break": 42,
+    "regen": 89
+   },
+   "trait": "Judgment Storm",
+   "evolution_family": [
+    "Eko",
+    "Eklue"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-eko/"
+  },
+  {
+   "no": "033",
+   "name": "Eklue",
+   "elements": [
+    "Wind"
+   ],
+   "roles": [
+    "Support"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "Forest of Falling Stars"
+   ],
+   "stats": {
+    "total": 518,
+    "hp": 82,
+    "atk": 132,
+    "pdef": 83,
+    "mdef": 67,
+    "break": 49,
+    "regen": 105
+   },
+   "trait": "Judgment Storm",
+   "evolution_family": [
+    "Eko",
+    "Eklue"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-eklue/"
+  },
+  {
+   "no": "034",
+   "name": "Budsquire",
+   "elements": [
+    "Grass"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Sea of Flowers",
+    "Rosetower Woods"
+   ],
+   "stats": {
+    "total": 424,
+    "hp": 82,
+    "atk": 103,
+    "pdef": 59,
+    "mdef": 59,
+    "break": 43,
+    "regen": 78
+   },
+   "trait": "Sword Dance",
+   "evolution_family": [
+    "Budsquire",
+    "Thornblade",
+    "Melloblum"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-budsquire/"
+  },
+  {
+   "no": "035",
+   "name": "Thornblade",
+   "elements": [
+    "Grass"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "Sea of Flowers"
+   ],
+   "stats": {
+    "total": 499,
+    "hp": 96,
+    "atk": 121,
+    "pdef": 70,
+    "mdef": 70,
+    "break": 50,
+    "regen": 92
+   },
+   "trait": "Sword Dance",
+   "evolution_family": [
+    "Budsquire",
+    "Thornblade",
+    "Melloblum"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-thornblade/"
+  },
+  {
+   "no": "036",
+   "name": "Melloblum",
+   "elements": [
+    "Grass"
+   ],
+   "roles": [
+    "Support"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "Rosetower Woods"
+   ],
+   "stats": {
+    "total": 512,
+    "hp": 95,
+    "atk": 108,
+    "pdef": 70,
+    "mdef": 70,
+    "break": 91,
+    "regen": 78
+   },
+   "trait": "Phantom Opening",
+   "evolution_family": [
+    "Budsquire",
+    "Thornblade",
+    "Melloblum"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-melloblum/"
+  },
+  {
+   "no": "037",
+   "name": "Pomegg",
+   "elements": [
+    "Grass"
+   ],
+   "roles": [
+    "Breaker"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Rosetower Woods"
+   ],
+   "stats": {
+    "total": 455,
+    "hp": 74,
+    "atk": 72,
+    "pdef": 68,
+    "mdef": 65,
+    "break": 91,
+    "regen": 85
+   },
+   "trait": "Tuning",
+   "evolution_family": [
+    "Pomegg",
+    "Dazmand",
+    "Pomawk"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-pomegg/"
+  },
+  {
+   "no": "038",
+   "name": "Dazmand",
+   "elements": [
+    "Lightning"
+   ],
+   "roles": [
+    "Support"
+   ],
+   "stage": "Nova",
+   "habitats": [],
+   "stats": {
+    "total": 532,
+    "hp": 100,
+    "atk": 108,
+    "pdef": 81,
+    "mdef": 81,
+    "break": 91,
+    "regen": 71
+   },
+   "trait": "Spotlight Moment",
+   "evolution_family": [
+    "Pomegg",
+    "Dazmand",
+    "Pomawk"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-dazmand/"
+  },
+  {
+   "no": "039",
+   "name": "Pomawk",
+   "elements": [
+    "Grass"
+   ],
+   "roles": [
+    "Breaker"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "Rosetower Woods"
+   ],
+   "stats": {
+    "total": 535,
+    "hp": 87,
+    "atk": 85,
+    "pdef": 80,
+    "mdef": 76,
+    "break": 107,
+    "regen": 100
+   },
+   "trait": "Tuning",
+   "evolution_family": [
+    "Pomegg",
+    "Dazmand",
+    "Pomawk"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-pomawk/"
+  },
+  {
+   "no": "040",
+   "name": "Dewy",
+   "elements": [
+    "Dark"
+   ],
+   "roles": [
+    "Support"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Sea of Flowers",
+    "Rosetower Woods"
+   ],
+   "stats": {
+    "total": 437,
+    "hp": 71,
+    "atk": 90,
+    "pdef": 58,
+    "mdef": 55,
+    "break": 69,
+    "regen": 94
+   },
+   "trait": "Dangerous Fragrance",
+   "evolution_family": [
+    "Dewy",
+    "Fragrancier"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-dewy/"
+  },
+  {
+   "no": "041",
+   "name": "Fragrancier",
+   "elements": [
+    "Dark"
+   ],
+   "roles": [
+    "Support"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "Sea of Flowers"
+   ],
+   "stats": {
+    "total": 514,
+    "hp": 84,
+    "atk": 106,
+    "pdef": 68,
+    "mdef": 65,
+    "break": 81,
+    "regen": 110
+   },
+   "trait": "Dangerous Fragrance",
+   "evolution_family": [
+    "Dewy",
+    "Fragrancier"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-fragrancier/"
+  },
+  {
+   "no": "042",
+   "name": "Wisptis",
+   "elements": [
+    "Dark"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Berylline Causeway"
+   ],
+   "stats": {
+    "total": 419,
+    "hp": 77,
+    "atk": 108,
+    "pdef": 60,
+    "mdef": 54,
+    "break": 43,
+    "regen": 77
+   },
+   "trait": "Battle Fervor",
+   "evolution_family": [
+    "Wisptis",
+    "Fulmintis",
+    "Ignitis"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-wisptis/"
+  },
+  {
+   "no": "043",
+   "name": "Ignitis",
+   "elements": [
+    "Dark"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "Berylline Causeway"
+   ],
+   "stats": {
+    "total": 492,
+    "hp": 90,
+    "atk": 128,
+    "pdef": 70,
+    "mdef": 63,
+    "break": 50,
+    "regen": 91
+   },
+   "trait": "Battle Fervor",
+   "evolution_family": [
+    "Wisptis",
+    "Fulmintis",
+    "Ignitis"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-ignitis/"
+  },
+  {
+   "no": "044",
+   "name": "Fulmintis",
+   "elements": [
+    "Lightning"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": "Nova",
+   "habitats": [],
+   "stats": {
+    "total": 520,
+    "hp": 99,
+    "atk": 130,
+    "pdef": 66,
+    "mdef": 70,
+    "break": 50,
+    "regen": 105
+   },
+   "trait": "Electro Stash",
+   "evolution_family": [
+    "Wisptis",
+    "Fulmintis",
+    "Ignitis"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-fulmintis/"
+  },
+  {
+   "no": "045",
+   "name": "Bonesky",
+   "elements": [
+    "Ice"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Beast Fang Ridge",
+    "Driftwise Meadow"
+   ],
+   "stats": {
+    "total": 377,
+    "hp": 71,
+    "atk": 88,
+    "pdef": 56,
+    "mdef": 57,
+    "break": 38,
+    "regen": 67
+   },
+   "trait": "Biting Wind",
+   "evolution_family": [
+    "Bonesky",
+    "Fenrier"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-bonesky/"
+  },
+  {
+   "no": "046",
+   "name": "Fenrier",
+   "elements": [
+    "Ice"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": "Gamma",
+   "habitats": [
+    "Beast Fang Ridge",
+    "Driftwise Meadow"
+   ],
+   "stats": {
+    "total": 453,
+    "hp": 86,
+    "atk": 105,
+    "pdef": 68,
+    "mdef": 68,
+    "break": 45,
+    "regen": 81
+   },
+   "trait": "Biting Wind",
+   "evolution_family": [
+    "Bonesky",
+    "Fenrier"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-fenrier/"
+  },
+  {
+   "no": "047",
+   "name": "Glynsera",
+   "elements": [
+    "Ice"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "Beast Fang Ridge"
+   ],
+   "stats": {
+    "total": 503,
+    "hp": 95,
+    "atk": 117,
+    "pdef": 75,
+    "mdef": 76,
+    "break": 50,
+    "regen": 90
+   },
+   "trait": "Biting Wind",
+   "evolution_family": [
+    "Bonesky",
+    "Fenrier"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-glynsera/"
+  },
+  {
+   "no": "048",
+   "name": "Bolty",
+   "elements": [
+    "Lightning"
+   ],
+   "roles": [
+    "Breaker"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Blitzwood"
+   ],
+   "stats": {
+    "total": 450,
+    "hp": 85,
+    "atk": 85,
+    "pdef": 60,
+    "mdef": 60,
+    "break": 87,
+    "regen": 73
+   },
+   "trait": "Power Sustain",
+   "evolution_family": [
+    "Bolty",
+    "Blazen"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-bolty/"
+  },
+  {
+   "no": "049",
+   "name": "Blazen",
+   "elements": [
+    "Lightning"
+   ],
+   "roles": [
+    "Breaker"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "Blitzwood"
+   ],
+   "stats": {
+    "total": 530,
+    "hp": 100,
+    "atk": 100,
+    "pdef": 70,
+    "mdef": 70,
+    "break": 104,
+    "regen": 86
+   },
+   "trait": "Power Sustain",
+   "evolution_family": [
+    "Bolty",
+    "Blazen"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-blazen/"
+  },
+  {
+   "no": "050",
+   "name": "Susuta",
+   "elements": [
+    "Water"
+   ],
+   "roles": [
+    "Breaker"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Echoback Landing"
+   ],
+   "stats": {
+    "total": 411,
+    "hp": 81,
+    "atk": 61,
+    "pdef": 53,
+    "mdef": 80,
+    "break": 72,
+    "regen": 64
+   },
+   "trait": "Appeal",
+   "evolution_family": [
+    "Susuta",
+    "Popota"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-susuta/"
+  },
+  {
+   "no": "051",
+   "name": "Popota",
+   "elements": [
+    "Water"
+   ],
+   "roles": [
+    "Breaker"
+   ],
+   "stage": "Gamma",
+   "habitats": [
+    "Echoback Landing"
+   ],
+   "stats": {
+    "total": 471,
+    "hp": 92,
+    "atk": 96,
+    "pdef": 68,
+    "mdef": 68,
+    "break": 80,
+    "regen": 67
+   },
+   "trait": "Appeal",
+   "evolution_family": [
+    "Susuta",
+    "Popota"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-popota/"
+  },
+  {
+   "no": "052",
+   "name": "Piopiota",
+   "elements": [
+    "Water"
+   ],
+   "roles": [
+    "Support"
+   ],
+   "stage": "Nova",
+   "habitats": [],
+   "stats": {
+    "total": 532,
+    "hp": 102,
+    "atk": 108,
+    "pdef": 75,
+    "mdef": 75,
+    "break": 98,
+    "regen": 74
+   },
+   "trait": "Radiant Charm",
+   "evolution_family": [
+    "Susuta",
+    "Popota"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-piopiota/"
+  },
+  {
+   "no": "053",
+   "name": "Panpanta",
+   "elements": [
+    "Water"
+   ],
+   "roles": [
+    "Breaker"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "Echoback Landing"
+   ],
+   "stats": {
+    "total": 545,
+    "hp": 104,
+    "atk": 85,
+    "pdef": 70,
+    "mdef": 106,
+    "break": 100,
+    "regen": 80
+   },
+   "trait": "Appeal",
+   "evolution_family": [
+    "Susuta",
+    "Popota"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-panpanta/"
+  },
+  {
+   "no": "054",
+   "name": "Shelly",
+   "elements": [
+    "Water"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Crescent Bay",
+    "Echoback Landing"
+   ],
+   "stats": {
+    "total": 382,
+    "hp": 75,
+    "atk": 90,
+    "pdef": 56,
+    "mdef": 56,
+    "break": 39,
+    "regen": 66
+   },
+   "trait": "Tidal Heart",
+   "evolution_family": [
+    "Shelly",
+    "Sheldon"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-shelly/"
+  },
+  {
+   "no": "055",
+   "name": "Sheldon",
+   "elements": [
+    "Water"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": "Gamma",
+   "habitats": [
+    "Echoback Landing"
+   ],
+   "stats": {
+    "total": 458,
+    "hp": 90,
+    "atk": 109,
+    "pdef": 68,
+    "mdef": 68,
+    "break": 44,
+    "regen": 79
+   },
+   "trait": "Tidal Heart",
+   "evolution_family": [
+    "Shelly",
+    "Sheldon"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-sheldon/"
+  },
+  {
+   "no": "056",
+   "name": "Sherro",
+   "elements": [
+    "Water"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": "Nova",
+   "habitats": [],
+   "stats": {
+    "total": 509,
+    "hp": 100,
+    "atk": 121,
+    "pdef": 75,
+    "mdef": 75,
+    "break": 50,
+    "regen": 88
+   },
+   "trait": "Tidal Heart",
+   "evolution_family": [
+    "Shelly",
+    "Sheldon"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-sherro/"
+  },
+  {
+   "no": "057",
+   "name": "Baleetle",
+   "elements": [
+    "Earth"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Berylline Causeway"
+   ],
+   "stats": {
+    "total": 442,
+    "hp": 77,
+    "atk": 102,
+    "pdef": 68,
+    "mdef": 68,
+    "break": 42,
+    "regen": 85
+   },
+   "trait": "Overloaded Engine",
+   "evolution_family": [
+    "Baleetle",
+    "Waleetle",
+    "Bouldus"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-baleetle/"
+  },
+  {
+   "no": "058",
+   "name": "Waleetle",
+   "elements": [
+    "Earth"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "Berylline Causeway"
+   ],
+   "stats": {
+    "total": 520,
+    "hp": 90,
+    "atk": 120,
+    "pdef": 80,
+    "mdef": 80,
+    "break": 50,
+    "regen": 100
+   },
+   "trait": "Overloaded Engine",
+   "evolution_family": [
+    "Baleetle",
+    "Waleetle",
+    "Bouldus"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-waleetle/"
+  },
+  {
+   "no": "059",
+   "name": "Bouldus",
+   "elements": [
+    "Earth"
+   ],
+   "roles": [
+    "Support"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "Berylline Causeway"
+   ],
+   "stats": {
+    "total": 521,
+    "hp": 91,
+    "atk": 119,
+    "pdef": 101,
+    "mdef": 54,
+    "break": 52,
+    "regen": 104
+   },
+   "trait": "Rock Empowerment",
+   "evolution_family": [
+    "Baleetle",
+    "Waleetle",
+    "Bouldus"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-bouldus/"
+  },
+  {
+   "no": "060",
+   "name": "Fentuft",
+   "elements": [
+    "Lightning"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Driftwise Meadow"
+   ],
+   "stats": {
+    "total": 429,
+    "hp": 85,
+    "atk": 106,
+    "pdef": 60,
+    "mdef": 60,
+    "break": 41,
+    "regen": 77
+   },
+   "trait": "Thunderbond",
+   "evolution_family": [
+    "Fentuft",
+    "Fenmane"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-fentuft/"
+  },
+  {
+   "no": "061",
+   "name": "Fenmane",
+   "elements": [
+    "Lightning"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "Driftwise Meadow"
+   ],
+   "stats": {
+    "total": 505,
+    "hp": 100,
+    "atk": 125,
+    "pdef": 70,
+    "mdef": 70,
+    "break": 50,
+    "regen": 90
+   },
+   "trait": "Thunderbond",
+   "evolution_family": [
+    "Fentuft",
+    "Fenmane"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-fenmane/"
+  },
+  {
+   "no": "062",
+   "name": "Helmut",
+   "elements": [
+    "Dark"
+   ],
+   "roles": [
+    "Breaker"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Russet Highlands"
+   ],
+   "stats": {
+    "total": 339,
+    "hp": 60,
+    "atk": 52,
+    "pdef": 68,
+    "mdef": 48,
+    "break": 60,
+    "regen": 51
+   },
+   "trait": "Guardbreak Resonance",
+   "evolution_family": [
+    "Helmut",
+    "Pawney",
+    "Rookey"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-helmut/"
+  },
+  {
+   "no": "063",
+   "name": "Pawney",
+   "elements": [
+    "Dark"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": "Nova",
+   "habitats": [],
+   "stats": {
+    "total": 512,
+    "hp": 90,
+    "atk": 128,
+    "pdef": 89,
+    "mdef": 70,
+    "break": 55,
+    "regen": 80
+   },
+   "trait": "Pursuit",
+   "evolution_family": [
+    "Helmut",
+    "Pawney",
+    "Rookey"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-pawney/"
+  },
+  {
+   "no": "064",
+   "name": "Rookey",
+   "elements": [
+    "Dark"
+   ],
+   "roles": [
+    "Breaker"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "Russet Highlands"
+   ],
+   "stats": {
+    "total": 548,
+    "hp": 103,
+    "atk": 92,
+    "pdef": 103,
+    "mdef": 70,
+    "break": 105,
+    "regen": 75
+   },
+   "trait": "Guardbreak Resonance",
+   "evolution_family": [
+    "Helmut",
+    "Pawney",
+    "Rookey"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-rookey/"
+  },
+  {
+   "no": "065",
+   "name": "Jawling",
+   "elements": [
+    "Wind"
+   ],
+   "roles": [
+    "Breaker"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Russet Highlands"
+   ],
+   "stats": {
+    "total": 416,
+    "hp": 79,
+    "atk": 64,
+    "pdef": 83,
+    "mdef": 51,
+    "break": 76,
+    "regen": 63
+   },
+   "trait": "Counter Strike",
+   "evolution_family": [
+    "Jawling"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-jawling/"
+  },
+  {
+   "no": "066",
+   "name": "Helmwhelp",
+   "elements": [
+    "Wind"
+   ],
+   "roles": [
+    "Breaker"
+   ],
+   "stage": "Gamma",
+   "habitats": [
+    "Russet Highlands"
+   ],
+   "stats": {
+    "total": 500,
+    "hp": 95,
+    "atk": 76,
+    "pdef": 100,
+    "mdef": 61,
+    "break": 92,
+    "regen": 76
+   },
+   "trait": "Counter Strike",
+   "evolution_family": [
+    "Helmwhelp",
+    "Helgon",
+    "Infergon"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-helmwhelp/"
+  },
+  {
+   "no": "067",
+   "name": "Helgon",
+   "elements": [
+    "Wind"
+   ],
+   "roles": [
+    "Breaker"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "Russet Highlands"
+   ],
+   "stats": {
+    "total": 555,
+    "hp": 105,
+    "atk": 85,
+    "pdef": 111,
+    "mdef": 68,
+    "break": 102,
+    "regen": 84
+   },
+   "trait": "Counter Strike",
+   "evolution_family": [
+    "Helmwhelp",
+    "Helgon",
+    "Infergon"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-helgon/"
+  },
+  {
+   "no": "068",
+   "name": "Infergon",
+   "elements": [
+    "Fire"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": "Nova",
+   "habitats": [],
+   "stats": {
+    "total": 536,
+    "hp": 100,
+    "atk": 114,
+    "pdef": 81,
+    "mdef": 98,
+    "break": 53,
+    "regen": 90
+   },
+   "trait": "Power of Fire",
+   "evolution_family": [
+    "Helmwhelp",
+    "Helgon",
+    "Infergon"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-infergon/"
+  },
+  {
+   "no": "069",
+   "name": "Cubbo",
+   "elements": [
+    "Earth"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Rosetower Woods"
+   ],
+   "stats": {
+    "total": 445,
+    "hp": 92,
+    "atk": 107,
+    "pdef": 71,
+    "mdef": 62,
+    "break": 42,
+    "regen": 71
+   },
+   "trait": "Raging Rampage",
+   "evolution_family": [
+    "Cubbo",
+    "Grizbo"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-cubbo/"
+  },
+  {
+   "no": "070",
+   "name": "Grizbo",
+   "elements": [
+    "Earth"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "Rosetower Woods"
+   ],
+   "stats": {
+    "total": 524,
+    "hp": 108,
+    "atk": 126,
+    "pdef": 83,
+    "mdef": 73,
+    "break": 50,
+    "regen": 84
+   },
+   "trait": "Raging Rampage",
+   "evolution_family": [
+    "Cubbo",
+    "Grizbo"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-grizbo/"
+  },
+  {
+   "no": "071",
+   "name": "Pebbling",
+   "elements": [
+    "Earth"
+   ],
+   "roles": [
+    "Breaker"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Zephyrus Landbridge"
+   ],
+   "stats": {
+    "total": 412,
+    "hp": 83,
+    "atk": 68,
+    "pdef": 52,
+    "mdef": 74,
+    "break": 79,
+    "regen": 56
+   },
+   "trait": "Earth Affinity",
+   "evolution_family": [
+    "Pebbling",
+    "Lavazar",
+    "Geodeback"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-pebbling/"
+  },
+  {
+   "no": "072",
+   "name": "Lavazar",
+   "elements": [
+    "Fire",
+    "Earth"
+   ],
+   "roles": [
+    "Breaker"
+   ],
+   "stage": "Gamma",
+   "habitats": [
+    "Zephyrus Landbridge"
+   ],
+   "stats": {
+    "total": 494,
+    "hp": 99,
+    "atk": 82,
+    "pdef": 63,
+    "mdef": 89,
+    "break": 93,
+    "regen": 68
+   },
+   "trait": "Pyro Charge",
+   "evolution_family": [
+    "Pebbling",
+    "Lavazar",
+    "Geodeback"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-lavazar/"
+  },
+  {
+   "no": "073",
+   "name": "Magmarex",
+   "elements": [
+    "Fire",
+    "Earth"
+   ],
+   "roles": [
+    "Breaker"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "Zephyrus Landbridge"
+   ],
+   "stats": {
+    "total": 549,
+    "hp": 110,
+    "atk": 91,
+    "pdef": 70,
+    "mdef": 99,
+    "break": 104,
+    "regen": 75
+   },
+   "trait": "Pyro Charge",
+   "evolution_family": [
+    "Pebbling",
+    "Lavazar",
+    "Geodeback"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-magmarex/"
+  },
+  {
+   "no": "074",
+   "name": "Geodeback",
+   "elements": [
+    "Earth"
+   ],
+   "roles": [
+    "Breaker"
+   ],
+   "stage": "Gamma",
+   "habitats": [],
+   "stats": {
+    "total": 495,
+    "hp": 99,
+    "atk": 81,
+    "pdef": 89,
+    "mdef": 54,
+    "break": 102,
+    "regen": 70
+   },
+   "trait": "Earth Affinity",
+   "evolution_family": [
+    "Pebbling",
+    "Lavazar",
+    "Geodeback"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-geodeback/"
+  },
+  {
+   "no": "075",
+   "name": "Minespine",
+   "elements": [
+    "Earth"
+   ],
+   "roles": [
+    "Breaker"
+   ],
+   "stage": "Nova",
+   "habitats": [],
+   "stats": {
+    "total": 550,
+    "hp": 110,
+    "atk": 90,
+    "pdef": 99,
+    "mdef": 60,
+    "break": 113,
+    "regen": 78
+   },
+   "trait": "Earth Affinity",
+   "evolution_family": [
+    "Pebbling",
+    "Lavazar",
+    "Geodeback"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-minespine/"
+  },
+  {
+   "no": "076",
+   "name": "Cozite",
+   "elements": [
+    "Earth"
+   ],
+   "roles": [
+    "Support"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Zephyrus Landbridge"
+   ],
+   "stats": {
+    "total": 438,
+    "hp": 77,
+    "atk": 77,
+    "pdef": 67,
+    "mdef": 67,
+    "break": 50,
+    "regen": 100
+   },
+   "trait": "Potent Erosion",
+   "evolution_family": [
+    "Cozite",
+    "Bailite"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-cozite/"
+  },
+  {
+   "no": "077",
+   "name": "Bailite",
+   "elements": [
+    "Earth"
+   ],
+   "roles": [
+    "Support"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "Zephyrus Landbridge"
+   ],
+   "stats": {
+    "total": 536,
+    "hp": 75,
+    "atk": 114,
+    "pdef": 85,
+    "mdef": 84,
+    "break": 103,
+    "regen": 75
+   },
+   "trait": "Potent Erosion",
+   "evolution_family": [
+    "Cozite",
+    "Bailite"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-bailite/"
+  },
+  {
+   "no": "078",
+   "name": "Bulbly",
+   "elements": [
+    "Lightning"
+   ],
+   "roles": [
+    "Support"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Tideblossom Coast"
+   ],
+   "stats": {
+    "total": 404,
+    "hp": 83,
+    "atk": 68,
+    "pdef": 63,
+    "mdef": 63,
+    "break": 37,
+    "regen": 90
+   },
+   "trait": "Arc Surge",
+   "evolution_family": [
+    "Bulbly",
+    "Veilfloat"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-bulbly/"
+  },
+  {
+   "no": "079",
+   "name": "Veilfloat",
+   "elements": [
+    "Lightning"
+   ],
+   "roles": [
+    "Support"
+   ],
+   "stage": "Gamma",
+   "habitats": [
+    "Tideblossom Coast"
+   ],
+   "stats": {
+    "total": 486,
+    "hp": 99,
+    "atk": 81,
+    "pdef": 77,
+    "mdef": 77,
+    "break": 45,
+    "regen": 107
+   },
+   "trait": "Arc Surge",
+   "evolution_family": [
+    "Bulbly",
+    "Veilfloat"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-veilfloat/"
+  },
+  {
+   "no": "080",
+   "name": "Luminelle",
+   "elements": [
+    "Lightning"
+   ],
+   "roles": [
+    "Support"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "Tideblossom Coast"
+   ],
+   "stats": {
+    "total": 540,
+    "hp": 110,
+    "atk": 90,
+    "pdef": 85,
+    "mdef": 85,
+    "break": 50,
+    "regen": 120
+   },
+   "trait": "Arc Surge",
+   "evolution_family": [
+    "Bulbly",
+    "Veilfloat"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-luminelle/"
+  },
+  {
+   "no": "081",
+   "name": "Fahloo",
+   "elements": [
+    "Water"
+   ],
+   "roles": [
+    "Regen"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Tideblossom Coast"
+   ],
+   "stats": {
+    "total": 459,
+    "hp": 102,
+    "atk": 76,
+    "pdef": 68,
+    "mdef": 76,
+    "break": 44,
+    "regen": 93
+   },
+   "trait": "Bubble",
+   "evolution_family": [
+    "Fahloo",
+    "Erlath"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-fahloo/"
+  },
+  {
+   "no": "082",
+   "name": "Erlath",
+   "elements": [
+    "Water"
+   ],
+   "roles": [
+    "Regen"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "Tideblossom Coast"
+   ],
+   "stats": {
+    "total": 540,
+    "hp": 120,
+    "atk": 90,
+    "pdef": 80,
+    "mdef": 90,
+    "break": 50,
+    "regen": 110
+   },
+   "trait": "Bubble",
+   "evolution_family": [
+    "Fahloo",
+    "Erlath"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-erlath/"
+  },
+  {
+   "no": "083",
+   "name": "Besauce",
+   "elements": [
+    "Lightning"
+   ],
+   "roles": [
+    "Regen"
+   ],
+   "stage": null,
+   "habitats": [],
+   "stats": {
+    "total": 521,
+    "hp": 82,
+    "atk": 89,
+    "pdef": 75,
+    "mdef": 75,
+    "break": 90,
+    "regen": 110
+   },
+   "trait": "Power Surge",
+   "evolution_family": [
+    "Besauce"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-besauce/"
+  },
+  {
+   "no": "084",
+   "name": "Reefish",
+   "elements": [
+    "Earth",
+    "Water"
+   ],
+   "roles": [
+    "Regen"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Crescent Bay"
+   ],
+   "stats": {
+    "total": 486,
+    "hp": 83,
+    "atk": 66,
+    "pdef": 75,
+    "mdef": 79,
+    "break": 91,
+    "regen": 92
+   },
+   "trait": "Overcharged Coral",
+   "evolution_family": [
+    "Reefish",
+    "Coraliz"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-reefish/"
+  },
+  {
+   "no": "085",
+   "name": "Coraliz",
+   "elements": [
+    "Earth",
+    "Water"
+   ],
+   "roles": [
+    "Regen"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "Crescent Bay"
+   ],
+   "stats": {
+    "total": 572,
+    "hp": 98,
+    "atk": 78,
+    "pdef": 88,
+    "mdef": 93,
+    "break": 107,
+    "regen": 108
+   },
+   "trait": "Overcharged Coral",
+   "evolution_family": [
+    "Reefish",
+    "Coraliz"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-coraliz/"
+  },
+  {
+   "no": "086",
+   "name": "Cheekie",
+   "elements": [
+    "Ice"
+   ],
+   "roles": [
+    "Breaker"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Crescent Bay"
+   ],
+   "stats": {
+    "total": 488,
+    "hp": 89,
+    "atk": 64,
+    "pdef": 76,
+    "mdef": 79,
+    "break": 92,
+    "regen": 88
+   },
+   "trait": "Hard Winter",
+   "evolution_family": [
+    "Cheekie",
+    "Wavwal"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-cheekie/"
+  },
+  {
+   "no": "087",
+   "name": "Wavwal",
+   "elements": [
+    "Ice"
+   ],
+   "roles": [
+    "Breaker"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "Crescent Bay"
+   ],
+   "stats": {
+    "total": 575,
+    "hp": 105,
+    "atk": 75,
+    "pdef": 89,
+    "mdef": 93,
+    "break": 110,
+    "regen": 103
+   },
+   "trait": "Hard Winter",
+   "evolution_family": [
+    "Cheekie",
+    "Wavwal"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-wavwal/"
+  },
+  {
+   "no": "088",
+   "name": "Bubbeep",
+   "elements": [
+    "Grass",
+    "Water"
+   ],
+   "roles": [
+    "Healer"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Crescent Bay"
+   ],
+   "stats": {
+    "total": 467,
+    "hp": 104,
+    "atk": 85,
+    "pdef": 78,
+    "mdef": 75,
+    "break": 43,
+    "regen": 82
+   },
+   "trait": "Bubble Energy",
+   "evolution_family": [
+    "Bubbeep",
+    "Glameep"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-bubbeep/"
+  },
+  {
+   "no": "089",
+   "name": "Glameep",
+   "elements": [
+    "Grass",
+    "Water"
+   ],
+   "roles": [
+    "Healer"
+   ],
+   "stage": "Nova",
+   "habitats": [],
+   "stats": {
+    "total": 550,
+    "hp": 122,
+    "atk": 100,
+    "pdef": 92,
+    "mdef": 89,
+    "break": 50,
+    "regen": 97
+   },
+   "trait": "Bubble Energy",
+   "evolution_family": [
+    "Bubbeep",
+    "Glameep"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-glameep/"
+  },
+  {
+   "no": "090",
+   "name": "Popapus",
+   "elements": [
+    "Water"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": "Lumin",
+   "habitats": [
+    "Crescent Bay"
+   ],
+   "stats": {
+    "total": 450,
+    "hp": 90,
+    "atk": 102,
+    "pdef": 58,
+    "mdef": 65,
+    "break": 45,
+    "regen": 90
+   },
+   "trait": "Gachapon",
+   "evolution_family": [
+    "Popapus",
+    "Gachapus"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-popapus/"
+  },
+  {
+   "no": "091",
+   "name": "Gachapus",
+   "elements": [
+    "Water"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": "Nova",
+   "habitats": [
+    "Crescent Bay"
+   ],
+   "stats": {
+    "total": 529,
+    "hp": 106,
+    "atk": 121,
+    "pdef": 68,
+    "mdef": 77,
+    "break": 51,
+    "regen": 106
+   },
+   "trait": "Gachapon",
+   "evolution_family": [
+    "Popapus",
+    "Gachapus"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-gachapus/"
+  },
+  {
+   "no": "092",
+   "name": "Malangel",
+   "elements": [
+    "Ice"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": "Lumin",
+   "habitats": [],
+   "stats": {
+    "total": 515,
+    "hp": 100,
+    "atk": 105,
+    "pdef": 80,
+    "mdef": 80,
+    "break": 50,
+    "regen": 100
+   },
+   "trait": "Bloodthirst",
+   "evolution_family": [
+    "Malangel",
+    "Malevsera"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-malangel/"
+  },
+  {
+   "no": "093",
+   "name": "Malevsera",
+   "elements": [
+    "Ice"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": "Nova",
+   "habitats": [],
+   "stats": {
+    "total": 525,
+    "hp": 88,
+    "atk": 125,
+    "pdef": 70,
+    "mdef": 80,
+    "break": 52,
+    "regen": 110
+   },
+   "trait": "Bloodthirst",
+   "evolution_family": [
+    "Malangel",
+    "Malevsera"
+   ],
+   "profile": "https://aniimo.wiki/creatures/aniimo-malevsera/"
+  },
+  {
+   "no": "9997",
+   "name": "Fennelun",
+   "elements": [
+    "Light"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": null,
+   "habitats": [],
+   "stats": {
+    "total": 504,
+    "hp": 90,
+    "atk": 116,
+    "pdef": 65,
+    "mdef": 65,
+    "break": 85,
+    "regen": 83
+   },
+   "trait": "Lunar Power",
+   "evolution_family": [],
+   "profile": "https://aniimo.wiki/creatures/aniimo-fennelun/"
+  },
+  {
+   "no": "9998",
+   "name": "Helion",
+   "elements": [
+    "Light"
+   ],
+   "roles": [
+    "DPS"
+   ],
+   "stage": null,
+   "habitats": [],
+   "stats": {
+    "total": 504,
+    "hp": 90,
+    "atk": 116,
+    "pdef": 65,
+    "mdef": 65,
+    "break": 85,
+    "regen": 83
+   },
+   "trait": "Solar Grace",
+   "evolution_family": [],
+   "profile": "https://aniimo.wiki/creatures/aniimo-helion/"
+  }
+ ]
+}

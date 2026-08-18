@@ -9,7 +9,10 @@ ad-light fan wiki with guides in English, Chinese, Japanese and Korean.
 - [`data/types.json`](data/types.json) — all 9 elements with aliases and the complete
   effectiveness matrix (19 super-effective / 28 resisted / 34 neutral), sources and caveats included
 - [`type-chart.svg`](type-chart.svg) — print-ready chart image, free to embed with attribution
-- `data/creatures.json` — creature index (coming at launch; roster is still under NDA-heavy beta)
+- [`data/creatures.json`](data/creatures.json) — the full 94-creature roster from the official
+  Aniimo Index: number, elements, roles, stages, habitats, base stats, traits, and evolution
+  families, with profile links into [aniimo.wiki](https://aniimo.wiki/creatures/aniimo-creatures-list/)
+  (No.013 still hidden; 9997/9998 are teaser entries; verified 2026-08-18)
 
 ## Key facts (as of 2026-08-16)
 
